@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-mysql
-  version: "6.8.0"
+  version: "6.8.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_mysql-${{ version }}.tar.gz
-  sha256: f897a138d6d4ec6c902e3bde5f6109065e04e36d270804a0bc9ad73b4fe5e530
+  sha256: 239e53735473f3239f7cf94d3958ca97641a114d8c53a1388de26f80c9c87c53
 
 build:
   noarch: python
